@@ -1,8 +1,9 @@
 # BLE names for mqtt. This file should be manually updated using the device address and name.
-
 "e4:ed:63:13:b8:8c": "Sensor-1"
 "dc:57:52:9f:cc:a5": "Sensor-2"
 "e5:e2:15:6f:f7:cd": "Sensor-3"
 "f3:dc:6d:f8:ca:33": "Sensor-4"
-"f3:90:3d:8e:b0:3f": "CO2-1"
+"f3:90:3d:8e:b0:3f": "CO2-3"
 "d6:51:34:23:37:57": "CO2-2"
+"da:f2:e4:05:30:a3": "CO2-1"
+
