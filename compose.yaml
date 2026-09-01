@@ -16,20 +16,29 @@ services:
     restart: always
     ports:
     - "5000:5000"
+    logging:
+      options:
+        max-size: 50m
 
   caen:
     user: 499:499
     build: caen
     container_name: caen
+    environment:
+      - TZ=Europe/Rome
     sysctls:
             -  "net.ipv4.ping_group_range=0 100000"
     volumes:
       - ./caenconfig.xml:/config.xml
       - ./caen/caen_server.sh:/caen_server.sh
-      - /scratch/CAENHVWrapper-6.3.tgz:/CAENHVWrapper-6.3.tgz
+#      - ./CAENHVWrapper-6.3.tgz:/CAENHVWrapper-6.3.tgz
     restart: always
     ports:
     - "7000:7000" 
+    logging:
+      options:
+        max-size: 50m
+
   marta-mqtt:
     user: 499:499
     build: marta-mqtt
@@ -38,12 +47,20 @@ services:
       - ./marta_registers.yml:/marta_registers.yml
       - ./marta-mqtt/:/scripts/
     restart: always
+    logging:
+      driver: "k8s-file"
+      options:
+        max_size: "50m"
+        max_backups: "3"
   testnode:
     build: testnode 
     volumes:
       - type: bind
         source: ${DATA_PREFIX}/scratch/opt/testnode
         target: /opt
+    logging:
+      options:
+        max-size: 50m
   ble-mqtt:
     user: 0:0
     container_name: ble-mqtt
@@ -59,6 +76,9 @@ services:
       - /lib/modules:/lib/modules
     #depends_on: 
     #  - mosquitto
+    logging:
+      options:
+        max-size: 50m
   coldroom-mqtt:
     container_name: coldroom-mqtt
     user: 499:499
@@ -67,16 +87,26 @@ services:
     environment:
       - COLDROOM_USERNAME=${COLDROOM_USERNAME}
       - COLDROOM_PASSWORD=${COLDROOM_PASSWORD}
-    depends_on: 
-      - mosquitto
+#    depends_on: 
+#      - mosquitto
+    logging:
+      options:
+        max-size: 50m
+    volumes:
+      - ./coldroom-mqtt/:/scripts/
   caen-mqtt:
     container_name: caen-mqtt
     user: 499:499
     build: caen-mqtt
     restart: always
-    depends_on: 
-      - caen
-      - mosquitto
+#    depends_on: 
+#      - caen
+#      - mosquitto
+    logging:
+      options:
+        max-size: 50m
+    volumes:
+      - ./caen-mqtt/:/scripts/
   mosquitto:
     image: eclipse-mosquitto
     user: 499:499
@@ -88,6 +118,9 @@ services:
     ports:
     - "1883:1883" 
     container_name: mosquitto
+    logging:
+      options:
+        max-size: 50m
   influxdb:
     user: 499:499
     image: influxdb
@@ -105,6 +138,9 @@ services:
       - DOCKER_INFLUXDB_INIT_ORG=pisaoutertracker
       - DOCKER_INFLUXDB_INIT_BUCKET=sensor_data
       - DOCKER_INFLUXDB_INIT_ADMIN_TOKEN=${INFLUXTOKEN}
+    logging:
+      options:
+        max-size: 50m
   
   telegraf:
     user: 499:499
@@ -113,9 +149,12 @@ services:
     restart: always
     volumes:
       - ./telegraf.conf:/etc/telegraf/telegraf.conf:ro
-    depends_on:
-      - mosquitto
-      - influxdb
+#    depends_on:
+#      - mosquitto
+#      - influxdb
+    logging:
+      options:
+        max-size: 50m
   
   grafana:
     user: 499:499
@@ -127,8 +166,13 @@ services:
     volumes:
       - ./grafana-provisioning:/etc/grafana/provisioning
       - ${DATA_PREFIX}/grafana/grafana-data:/var/lib/grafana
-    depends_on:
-      - influxdb
+    environment:
+      - GF_AUTH_ANONYMOUS_ENABLED=true
+#    depends_on:
+#      - influxdb
+    logging:
+      options:
+        max-size: 50m
 
 
 #  mongodbtestapp:
@@ -151,3 +195,6 @@ services:
         target: /data/db
     ports:
       - "27017:27017"
+    logging:
+      options:
+        max-size: 50m
