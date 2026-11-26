@@ -70,6 +70,15 @@ def ble_status():
                 ret = mqqttclient.publish(f"/ble/{device_name}", msg,retain=True,  properties=publish_properties)
                 logging.info(f"{device_name} ({device.device.addr}) {msg}")
 
-
+import os,time
 if __name__ == "__main__":
-    ble_status = ble_status()
+    try:
+        ble_status = ble_status()
+    except Exception as e:
+        print(e)
+        print("Catching error")
+        time.sleep(20)
+        os.system("rmmod btusb")
+        time.sleep(10)
+        os.system("modprobe btusb")
+        time.sleep(30) 
