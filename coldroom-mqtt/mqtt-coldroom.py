@@ -15,7 +15,7 @@ logging.basicConfig(
 def get_dew_point_c(t_air_c, rel_humidity):
     A = 17.27
     B = 237.7
-    alpha = ((A * t_air_c) / (B + t_air_c)) + math.log(rel_humidity/100.0)
+    alpha = ((A * t_air_c) / (B + t_air_c)) + math.log(abs(rel_humidity)/100.0)
     return (B * alpha) / (A - alpha)
 
 class ThermalStatus:
@@ -194,6 +194,7 @@ class ThermalStatus:
                     response[json_name] = raw_response.json()
                 except Exception as e:
                     logging.error(f"Error when decoding {json_name}: {e}")
+                    print(raw_response)
             except Exception as e:
                 logging.error(f"Error when getting {json_name}: {e}")
        #     time.sleep(1)

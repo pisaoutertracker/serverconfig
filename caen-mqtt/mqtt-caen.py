@@ -7,7 +7,7 @@ class tcp_util():
         self.ip          = ip
         self.port        = port
         self.socket      = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-#        self.socket.settimeout(1)
+        self.socket.settimeout(5)
 
         self.headerBytes = 8 
 

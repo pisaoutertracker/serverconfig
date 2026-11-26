@@ -1,17 +1,17 @@
 <Devices>
         <PowerSupply InUse="Yes" ID="caen" Model="CAEN" Series="SY4527" Connection="Ethernet" IPAddress="192.168.0.102" Timeout="3" Port="9221" UserName="admin" Password="burnincms"> 
-   <Channel ID="HV0.1" Channel="0" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
-   <Channel ID="HV0.2" Channel="1" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
-   <Channel ID="HV0.3" Channel="2" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
-   <Channel ID="HV0.4" Channel="3" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
-   <Channel ID="HV0.5" Channel="4" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
-   <Channel ID="HV0.6" Channel="5" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
-   <Channel ID="HV0.7" Channel="6" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
-   <Channel ID="HV0.8" Channel="7" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
-   <Channel ID="HV0.9" Channel="8" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
-   <Channel ID="HV0.10" Channel="9" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
-   <Channel ID="HV0.11" Channel="10" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
-   <Channel ID="HV0.12" Channel="11" Slot="0" InUse="Yes" I0Set="100" V0Set="300" RUp="10" RDwn="10" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
+   <Channel ID="HV0.1" Channel="0" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
+   <Channel ID="HV0.2" Channel="1" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
+   <Channel ID="HV0.3" Channel="2" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
+   <Channel ID="HV0.4" Channel="3" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
+   <Channel ID="HV0.5" Channel="4" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
+   <Channel ID="HV0.6" Channel="5" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
+   <Channel ID="HV0.7" Channel="6" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
+   <Channel ID="HV0.8" Channel="7" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
+   <Channel ID="HV0.9" Channel="8" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
+   <Channel ID="HV0.10" Channel="9" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
+   <Channel ID="HV0.11" Channel="10" Slot="0" InUse="Yes" I0Set="100" V0Set="600" RUp="10" RDwn="10" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
+   <Channel ID="HV0.12" Channel="11" Slot="0" InUse="Yes" I0Set="100" V0Set="300" RUp="10" RDwn="10" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
 
    <Channel ID="HV1.1" Channel="0" Slot="1" InUse="Yes" I0Set="100" V0Set="300" RUp="10" RDwn="10" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
    <Channel ID="HV1.2" Channel="1" Slot="1" InUse="Yes" I0Set="100" V0Set="300" RUp="10" RDwn="10" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="801"/>
@@ -90,6 +90,7 @@
    <Channel ID="LV10.6" Channel="5" Slot="10" InUse="Yes" I0Set="1.5" V0Set="10.5" RUp="5" RDwn="5" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="5" OVVThr="15"/>
    <Channel ID="LV10.7" Channel="6" Slot="10" InUse="Yes" I0Set="1.5" V0Set="10.5" RUp="5" RDwn="5" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="5" OVVThr="15"/>
    <Channel ID="LV10.8" Channel="7" Slot="10" InUse="Yes" I0Set="1.5" V0Set="10.5" RUp="5" RDwn="5" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="5" OVVThr="15"/>
+
    <Channel ID="LV11.1" Channel="0" Slot="11" InUse="Yes" I0Set="1.5" V0Set="10.5" RUp="5" RDwn="5" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="5" OVVThr="15"/>
    <Channel ID="LV11.2" Channel="1" Slot="11" InUse="Yes" I0Set="1.5" V0Set="10.5" RUp="5" RDwn="5" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="5" OVVThr="15"/>
    <Channel ID="LV11.3" Channel="2" Slot="11" InUse="Yes" I0Set="1.5" V0Set="10.5" RUp="5" RDwn="5" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="5" OVVThr="15"/>
@@ -98,6 +99,15 @@
    <Channel ID="LV11.6" Channel="5" Slot="11" InUse="Yes" I0Set="1.5" V0Set="10.5" RUp="5" RDwn="5" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="5" OVVThr="15"/>
    <Channel ID="LV11.7" Channel="6" Slot="11" InUse="Yes" I0Set="1.5" V0Set="10.5" RUp="5" RDwn="5" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="5" OVVThr="15"/>
    <Channel ID="LV11.8" Channel="7" Slot="11" InUse="Yes" I0Set="1.5" V0Set="10.5" RUp="5" RDwn="5" Trip="0.1" RUpTime="100" RDwTime="100" UNVThr="5" OVVThr="15"/>
+
+   <Channel ID="LV15.1" Channel="0" Slot="15" InUse="Yes" I0Set="0.1" V0Set="8" RUp="5" RDwn="5" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="15"/>
+   <Channel ID="LV15.2" Channel="1" Slot="15" InUse="Yes" I0Set="0.1" V0Set="8" RUp="5" RDwn="5" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="15"/>
+   <Channel ID="LV15.3" Channel="2" Slot="15" InUse="Yes" I0Set="0.1" V0Set="8" RUp="5" RDwn="5" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="15"/>
+   <Channel ID="LV15.4" Channel="3" Slot="15" InUse="Yes" I0Set="0.1" V0Set="8" RUp="5" RDwn="5" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="15"/>
+   <Channel ID="LV15.5" Channel="4" Slot="15" InUse="Yes" I0Set="0.1" V0Set="8" RUp="5" RDwn="5" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="15"/>
+   <Channel ID="LV15.6" Channel="5" Slot="15" InUse="Yes" I0Set="0.1" V0Set="8" RUp="5" RDwn="5" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="15"/>
+   <Channel ID="LV15.7" Channel="6" Slot="15" InUse="Yes" I0Set="0.1" V0Set="8" RUp="5" RDwn="5" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="15"/>
+   <Channel ID="LV15.8" Channel="7" Slot="15" InUse="Yes" I0Set="0.1" V0Set="8" RUp="5" RDwn="5" Trip="1000" RUpTime="100" RDwTime="100" UNVThr="0" OVVThr="15"/>
 
   </PowerSupply>
 </Devices>
